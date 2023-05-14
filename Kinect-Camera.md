@@ -1,6 +1,6 @@
 # Installing the Kinect Camera
 
-In order to use the Microsoft Kinect with the Pioneer robots, you must install a few packages on your laptop. Please follow these steps to install them:
+In order to use the Microsoft Kinect **connected to your laptop** with the Pioneer robots, you must install a few packages on your laptop. Please follow these steps to install them:
 
 ```
 sudo apt-get update
