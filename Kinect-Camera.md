@@ -29,3 +29,8 @@ cd ..
 catkin build
 source ~/catkin_ws/devel/setup.bash
 ```
+
+Now, in order for you to run the node that publishes the images coming from the Kinect, you must first run this command on a terminal, after connecting the USB to your computer and the Kinect to the power outlet or the robots.
+```
+dmesg
+```
